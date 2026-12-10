@@ -1,0 +1,11 @@
+git config --global user.name "Supawit Anantachaiwanit"
+git config --global user.email "supawit.an.69@ubu.ac.th"
+git clone https://github.com/Supawit-Anantachaiwanit/Lab01-69114540468.git
+cd Lab01-69114540468
+git status
+mkdir notes data
+touch data/.gitkeep
+python main.py
+git add .
+git commit -m "lab01: setup project structure"
+git push
